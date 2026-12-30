@@ -7,6 +7,14 @@ Local Bluesky CLI for posting and replying from the command line — a sibling o
 Dependency-free single file. Uses the AT Protocol. It tries your existing
 bsky.app browser session first, then falls back to an app password.
 
+## Set up with your AI agent
+
+Point your AI agent at [agent-ready.md](https://raw.githubusercontent.com/edihasaj/slash-bluesky/master/agent-ready.md):
+
+```text
+Set me up on slash-bluesky: https://raw.githubusercontent.com/edihasaj/slash-bluesky/master/agent-ready.md
+```
+
 ## Install
 ```bash
 cd ~/Projects/slash-bluesky && npm link    # exposes `slash-bluesky` and `slb`
